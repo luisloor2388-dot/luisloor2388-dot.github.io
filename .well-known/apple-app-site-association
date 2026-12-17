@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["8HV3XV635L.com.loorcorp.onyx"],
+        "components": [ { "/": "/wearables*", "comment": "Meta AI glasses callbacks" } ]
+      }
+    ]
+  }
+}
